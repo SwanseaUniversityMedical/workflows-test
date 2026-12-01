@@ -15,7 +15,7 @@ on:
 
 jobs:
   coverage-test-10-workflow:
-    uses: SwanseaUniversityMedical/workflows/.github/workflows/sonar-dotnet-10.yaml@v4.1.0-sonar-dotnet-10-workflow
+    uses: SwanseaUniversityMedical/workflows/.github/workflows/sonar-dotnet-10.yaml@v4.1.1-sonar-dotnet-10-workflow
     with:
       project-name: "workflows-test-coverage-test-10-workflow"
       project-file: "CoverageTest10.csproj"
