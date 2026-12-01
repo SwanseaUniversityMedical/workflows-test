@@ -19,7 +19,7 @@ jobs:
       labels: [self-hosted, linux, x64]
       group: sonar
     steps:
-      - uses: SwanseaUniversityMedical/workflows/.github/actions/sonar-dotnet-8@v3.1.0-sonar-dotnet-8-action
+      - uses: SwanseaUniversityMedical/workflows/.github/actions/sonar-dotnet-8@v3.1.1-sonar-dotnet-8-action
         with:
           project-name: "workflows-test-coverage-test-8"
           project-file: "CoverageTest8.csproj"
